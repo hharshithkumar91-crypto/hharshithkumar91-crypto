@@ -1,0 +1,26 @@
+[
+  {
+    "id": "v1",
+    "village": "Manibeli",
+    "subDistrict": "Akkalkuwa",
+    "district": "Nandurbar",
+    "state": "Maharashtra",
+    "country": "India"
+  },
+  {
+    "id": "v2",
+    "village": "Rampur",
+    "subDistrict": "Rampur",
+    "district": "Rampur",
+    "state": "Uttar Pradesh",
+    "country": "India"
+  },
+  {
+    "id": "v3",
+    "village": "Kothapalli",
+    "subDistrict": "Guntur",
+    "district": "Guntur",
+    "state": "Andhra Pradesh",
+    "country": "India"
+  }
+]
